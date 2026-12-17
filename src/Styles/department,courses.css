@@ -1,0 +1,90 @@
+/* ALL THESE ARE APPLY ON THE OTHER PARTS OF BUSINESS, MEDICAL , ARTS AND COMPUTER */
+.about-course{
+height: 600px;
+}
+.heading-of-BM{
+position:absolute;
+top: 40%;
+left: 25%;
+z-index: 1;
+filter: brightness(100%);
+font-size: 3rem;
+color: white;
+font-family: "Merriweather", serif; 
+
+}
+.introduction-of-BM{
+position: absolute;
+top: 60%;
+right: 2%;
+left: 2%;
+z-index: 1;
+filter: brightness(100%);
+font-size: 1.2rem;
+font-weight: 600;
+color: white;
+font-family: "Titillium Web", sans-serif;
+text-align: center;
+}
+.business-and-management-img{
+background-size: cover;
+width: 100%;
+filter: brightness(25%) blur(2px);
+z-index: 0;
+height: 500px;
+}
+.heading-for-bachelor{
+font-family: "Merriweather", serif; 
+font-size: 3rem;
+color: #67c7ff;
+}
+.all-courses-of-business{
+display: grid;
+grid-template-columns: auto auto;
+margin-bottom: 15%;
+/* border: 2px solid green; */
+}
+.course-container{
+text-align: center;
+/* border: 1px solid red; */
+margin: 5%;
+height: 250px;
+background-color:rgb(234, 234, 234) ;
+box-shadow: 1.5px 2px 5px rgb(156, 156, 156);
+}
+.course_name{
+font-size: 2rem;
+font-family: "Merriweather", serif; 
+}
+.course-full-form{
+font-family: "Titillium Web", sans-serif;
+padding-bottom: 0;
+margin-bottom: 1%;
+}
+.for-dispription{
+font-family: "Merriweather", serif; 
+font-size: 0.8rem;
+/* padding-top: 0;
+margin-top: 0; */
+}
+.read-more-btn{
+width: 70%;
+margin-top: 5%;
+background-color:#67c7ff;
+color: white;
+/* border: 0.5px solid rgb(171, 171, 171); */
+border: none;
+font-size: 0.9rem;
+height: 25px;
+}
+.read-more-btn:hover{
+box-shadow: 1px 1px 2px grey;
+background-color: #7acdfd;
+color: rgb(224, 247, 255);
+
+}
+.read-more-btn:active{
+  border: 0.5px solid rgb(171, 171, 171);
+  background-color: #67c7ff;
+ color: white;
+}

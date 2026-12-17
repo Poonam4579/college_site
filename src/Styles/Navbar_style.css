@@ -81,3 +81,11 @@ z-index: 10;
   padding-top: 7%;
 }
 
+@media (max-width: 440px){
+  .for_logo{
+    width: 25%;
+  }
+  .for_btns{
+display: none;
+  }
+}

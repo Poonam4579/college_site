@@ -42,7 +42,7 @@ const Navbar = () => {
         {Departments_btn_move && (
           <div className='link_conatiner'>
             <Link to='/Business&Management' className='link_btn'>Business & Management</Link>
-            <Link to='/Commerce' className='link_btn'>Commerce</Link>
+            <Link to='/Commerce' className='link_btn'>Medical</Link>
             <Link to='/Arts' className='link_btn'>Arts</Link>
             <Link to='/Computers' className='link_btn'>Computer Department</Link>
           </div>
