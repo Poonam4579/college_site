@@ -6,8 +6,10 @@ import { BrowserRouter } from 'react-router'
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter basename="/college_site">
-  {/* <BrowserRouter> */}
+ 
     <App />
     </BrowserRouter>
   
 )
+
+
