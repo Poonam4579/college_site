@@ -6,7 +6,7 @@ import '../Styles/department,courses.css'
 import medicalImg from '../assets/123256832.avif'
 
 
-const Commerce = () => {
+const Medical = () => {
   return (
      <div>
       <Navbar />
@@ -39,4 +39,4 @@ const Commerce = () => {
   )
 }
 
-export default Commerce
+export default Medical

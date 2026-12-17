@@ -8,7 +8,7 @@ import Achieve from './Pages/Achieve'
 import Principle_s_msg from './Pages/Principle_s_msg'
 import Arts from './Pages/Arts'
 import Business_Management from './Pages/Business&Management'
-import Commerce from './Pages/Medical'
+import Medical from './Pages/Medical'
 import Computers from './Pages/Computers'
 import Addmission_process from './Pages/Addmission_process'
 import Addmission_eligibility from './Pages/Addmission_eligibility'
@@ -38,7 +38,7 @@ const App = () => {
         <Route path='/Principle_s_msg' element={<Principle_s_msg />} />
         <Route path='/Arts' element={<Arts />} />
         <Route path='/Business&Management' element={<Business_Management />} />
-        <Route path='/Commerce' element={<Commerce />} />
+        <Route path='/Medical' element={<Medical />} />
         <Route path='/Computers' element={<Computers />} />
         <Route path='/Faculty' element={<Faculty />} />
         <Route path='/Addmission_process' element={<Addmission_process />} />
