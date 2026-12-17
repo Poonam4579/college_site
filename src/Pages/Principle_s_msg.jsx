@@ -3,6 +3,7 @@ import Navbar from '../Components/Navbar'
 import Footer from '../Components/footer'
 import '../Styles/home.css'
 import '../Styles/About.css'
+import principal from '../assets/images (6).jpg'
 
 const Principle_s_msg = () => {
   return (
@@ -16,7 +17,7 @@ const Principle_s_msg = () => {
             As we look toward the future, our focus remains on fostering a culture of research, creativity, and inclusivity. Whether you are a current student, an alumnus, or a visitor exploring our campus for the first time, I invite you to join us on this journey of learning, growth, and transformation."
             </p>
           </div>
-          <div className='founder_img'><img src="../src/assets/images (6).jpg" alt="teacher-img" /></div>
+          <div className='founder_img'><img src={principal} alt="teacher-img" /></div>
       </div>
       
       <Footer />

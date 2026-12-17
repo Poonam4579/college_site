@@ -1,6 +1,10 @@
 import React from 'react'
 import { Link } from 'react-router'
 import "../Styles/home.css"
+import insta from '../assets/insta-removebg-preview (1).png'
+import facebook from '../assets/face__6_-removebg-preview.png'
+import linkdin from '../assets/image-removebg-preview.png'
+import utube from '../assets/u_tube__6_-removebg-preview.png'
 
 
 const Footer = () => {
@@ -16,10 +20,10 @@ const Footer = () => {
       </div>
       <div className='box4'>
         <div className='for-links'>
-            <Link to='https://www.instagram.com/' className='link-img'><img src="../src/assets/insta-removebg-preview (1).png" alt="insta" className='footer-link-logo-apps' /></Link> 
-            <Link to='https://in.linkedin.com/'><img src="../src/assets/image-removebg-preview.png" alt="insta" className='footer-link-logo-apps' /></Link>
-            <Link to='https://www.facebook.com/'><img src="../src/assets/u_tube__6_-removebg-preview.png" alt="insta" className='footer-link-logo-apps' /></Link>
-            <Link to='https://www.youtube.com/'><img src="../src/assets/face__6_-removebg-preview.png" alt="insta" className='footer-link-logo-apps' /></Link>
+            <Link to='https://www.instagram.com/' className='link-img'><img src={insta} alt="insta" className='footer-link-logo-apps' /></Link> 
+            <Link to='https://in.linkedin.com/'><img src={linkdin} alt="insta" className='footer-link-logo-apps' /></Link>
+            <Link to='https://www.facebook.com/'><img src={facebook} alt="insta" className='footer-link-logo-apps' /></Link>
+            <Link to='https://www.youtube.com/'><img src={utube} alt="insta" className='footer-link-logo-apps' /></Link>
         </div>
 
         <Link to ='/History' className='privacy'>Privacy Policy</Link>

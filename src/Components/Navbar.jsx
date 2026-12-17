@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router'
 import "../Styles/Navbar_style.css"
+import logoImg from "../assets/logo.png"
 
 const Navbar = () => {
   const [About_btn_move, setAbout_btn_move] = useState(false)
@@ -12,7 +13,7 @@ const Navbar = () => {
   return (
     <div className='main_conatiner'>
       <div className='for_logo'>
-        <img src="src\assets\logo.png" alt="logo" />
+        <img src={logoImg} alt="logo" />
       </div>
 
       <div className='for_btns'>

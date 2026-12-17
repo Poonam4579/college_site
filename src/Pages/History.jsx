@@ -3,6 +3,8 @@ import Navbar from '../Components/Navbar'
 import Footer from '../Components/footer'
 import '../Styles/home.css'
 import '../Styles/About.css'
+import principal from '../assets/images (6).jpg'
+import collgeImg from '../assets/images (7).jpg'
 
 const History = () => {
   return (
@@ -20,7 +22,7 @@ const History = () => {
             <h3 className='founder_heading'>👤 Our Visionary Founder</h3>
             <p className='about_founder'>The university owes its name and foundational momentum to John Harvard, a young Puritan minister from England. Upon his untimely death in 1638, he generously bequeathed half of his monetary estate and his entire library of over 320 volumes to the fledgling school. This monumental donation gave the institution the financial stability and academic resources it desperately needed to survive its earliest years. In recognition of his life-altering generosity, the General Court officially named the college in his honour in 1639, cementing John Harvard's legacy as the ultimate benefactor of modern higher learning.</p>
           </div>
-          <div className='founder_img'><img src="../src/assets/images (6).jpg" alt="" /></div>
+          <div className='founder_img'><img src={principal} alt="" /></div>
          
         </div>
 
@@ -29,7 +31,7 @@ const History = () => {
             <h3 className='current_heading'>🌐 The Current Scenario</h3>
             <p className='about_currrent_para'>Today, the university stands as a premier global hub for research and academic excellence, led by its 31st President, Alan M. Garber. The institution currently welcomes a vibrant community of over 24,000 undergraduate and graduate students from across the globe, supported by robust financial aid programs that ensure accessibility for families of all economic backgrounds. Navigating a rapidly evolving modern landscape, the university continues to lead advancements in artificial intelligence, cutting-edge science, and the humanities, preparing its graduates to enter high-impact industries worldwide.</p>
           </div>
-          <div className='current_img'><img src="../src/assets/images (7).jpg" alt="" /></div>
+          <div className='current_img'><img src={collgeImg} alt="" /></div>
          
         </div>
       </section>

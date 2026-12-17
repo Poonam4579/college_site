@@ -3,6 +3,8 @@ import Navbar from '../Components/Navbar'
 import Footer from '../Components/footer'
 import { Medical_courses } from '../Data/courses'
 import '../Styles/department,courses.css'
+import medicalImg from '../assets/123256832.avif'
+
 
 const Commerce = () => {
   return (
@@ -14,7 +16,7 @@ const Commerce = () => {
        <section className='about-course'>
               <h2 className='heading-of-BM'>Apt Medical Department</h2>
               <p className='introduction-of-BM'>Medical courses train students to prevent, diagnose, and treat illnesses while promoting overall public health. In India, these programs span clinical medicine, dental care, traditional systems of medicine, nursing, pharmacy, and allied health sciences, combining classroom science with hands-on hospital training. Most degree tracks accept students after Class 12 with Physics, Chemistry, and Biology (PCB), and admission to major clinical degrees takes place through national entrance exams such as NEET-UG.</p>
-              <img src="../src/assets/123256832.avif" alt="business-img" className='business-and-management-img' />
+              <img src={medicalImg} alt="business-img" className='business-and-management-img' />
             </section>
       
             <h2 className='heading-for-bachelor'>🩺Courses Available for Medical Students</h2>

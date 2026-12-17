@@ -3,6 +3,7 @@ import Navbar from '../Components/Navbar'
 import Footer from '../Components/footer'
 import { ComputerCourses } from '../Data/courses'
 import '../Styles/department,courses.css'
+import computerDeptImg from "../assets/images (30).jpg"
 
 const Computers = () => {
   return (
@@ -14,7 +15,7 @@ const Computers = () => {
        <section className='about-course'>
               <h2 className='heading-of-BM'> Computer applications</h2>
               <p className='introduction-of-BM'>The Department of Computer Science & Applications offers foundational and applied computing courses designed to build strong technical literacy, problem-solving skills, and practical readiness. Learners move from core concepts—such as hardware, operating systems, data representation, and networking—to structured programming, software tools, and safe digital practices.</p>
-              <img src="../src/assets/images (30).jpg" alt="business-img" className='business-and-management-img' />
+              <img src={computerDeptImg} alt="business-img" className='business-and-management-img' />
             </section>
       
             <h2 className='heading-for-bachelor'>💻Courses for Computer Students</h2>

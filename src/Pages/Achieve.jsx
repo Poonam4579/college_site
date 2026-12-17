@@ -3,14 +3,17 @@ import Navbar from '../Components/Navbar'
 import Footer from '../Components/footer'
 import '../Styles/home.css'
 import '../Styles/About.css'
-import {academic_students, placements_students, sportsAchievements } from '../Data/achievements'
+import { academic_students, placements_students, sportsAchievements } from '../Data/achievements'
+import heroImg from '../assets/istockphoto-2198907844-612x612.jpg'
+
+
 
 const Achieve = () => {
   return (
    <div className='Achievements'>
       <Navbar />
       <h2 className='achivements-heading'>Achievements</h2>
-      <img src="../src/assets/istockphoto-2198907844-612x612.jpg" alt=""  className='achieve-hero-image'/>
+      <img src={heroImg} alt="heroimg"  className='achieve-hero-image'/>
 
         <section className='rating'>
          
