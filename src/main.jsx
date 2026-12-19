@@ -5,7 +5,7 @@ import App from './App.jsx'
 import { BrowserRouter } from 'react-router'
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter basename="/college_site">
+  <BrowserRouter basename="/college_site/">
  
     <App />
     </BrowserRouter>
