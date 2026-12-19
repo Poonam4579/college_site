@@ -8,13 +8,13 @@ body{
 }
 .main_conatiner{
 display: flex;
-height : 125px;
+height : 100px;
 flex-direction: row;
 background-color: #1e2939;
 }
 .for_logo{
  width: 10%;
-height: 90px;
+/* height: 100px; */
 margin-right: 10%;
 }
 .for_logo img{
