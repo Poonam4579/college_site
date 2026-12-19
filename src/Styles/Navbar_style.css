@@ -8,7 +8,7 @@ body{
 }
 .main_conatiner{
 display: flex;
-height : 120px;
+height : 90px;
 flex-direction: row;
 background-color: #1e2939;
 }
