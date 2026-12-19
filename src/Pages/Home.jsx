@@ -84,9 +84,9 @@ const update_news = latestNews[index]
         </div>
 <hr />
         <div className='contact_right_box'>
-          <p>+1 78347-87345</p>
-          <p>+1 47847-88905</p>
-          <p>+1 86647-32405</p>
+          <p className='p-of-contact'>+1 78347-87345</p>
+          <p className='p-of-contact'>+1 47847-88905</p>
+          <p className='p-of-contact'>+1 86647-32405</p>
         </div>
       </section>
 
