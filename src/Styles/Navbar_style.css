@@ -82,7 +82,7 @@ z-index: 10;
   padding-top: 7%;
 }
 
-@media (max-width: 440px){
+@media (max-width: 480px){
   .for_logo{
     width: 25%;
   }
