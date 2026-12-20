@@ -81,6 +81,24 @@ z-index: 10;
 .all-btns{
   padding-top: 7%;
 }
+.hamburger{
+/* width: 3%;
+height: 21px;
+
+display: flex;
+flex-direction: column; */
+display: none;
+}
+/* .toggle-btn{
+  height: 2px;
+  width: 100%;
+  margin-bottom: 5px;
+  background-color: rgb(255, 255, 255);
+} */
+ .for_btns-of-slide{
+  display:none;
+ }
+
 
 @media (max-width: 480px){
   .for_logo{
@@ -89,4 +107,45 @@ z-index: 10;
   .for_btns{
 display: none;
   }
+  .hamburger{
+    display: block;
+width: 10%;
+height: 40px;
+/* border: 1px solid red; */
+display: flex;
+flex-direction: column;
+position: relative;
+top: 40%;
+left: 45%;
+
+}
+.toggle-btn{
+  height: 2px;
+  width: 100%;
+  margin-bottom: 10px;
+  background-color: rgb(255, 255, 255);
+}
+
+.all-btns{
+
+}
+.for_btns-of-slide{
+  display: block;
+  width: 100%;
+  height: 500px;
+  /* border: 1px solid red; */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #1e2939da ;
+  z-index: 1;
+}
+
+.for_link_btns{
+
+}
+.link_conatiner{
+  width: 100%;
+  
+}
 }

@@ -332,10 +332,10 @@ margin: 0;
   font-size: 3.2rem;
   letter-spacing: 2px ;
   left: 15%;
- 
+ z-index: 0;
   }
   .programs_link{
-    top: 30%;
+    top: 25%;
     left: 1%;
     font-size: 1.4rem;
   }
@@ -384,7 +384,7 @@ margin: 0;
     grid-template-columns:30% 30% 30%;
   }
   .programs_learn_btn{
-font-size : 0.7rem;
+font-size : 0.5rem;
 width: 70%;
 height: 20px;
   }
@@ -436,16 +436,16 @@ height: 250px;
 .box2{
     width: 30%;
 padding: 10px;
-/* font-size: 0.7rem; */
+font-size: 0.9rem;
   }
   .box3{
     width: 30%;
 padding: 10px;
-/* font-size: 0.7rem; */
+font-size: 0.9rem;
   }
   .box4{
     width: 30%;
 padding: 10px;
-/* font-size: 0.7rem; */
+font-size: 0.9rem;
   }
 }
