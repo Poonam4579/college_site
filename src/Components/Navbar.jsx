@@ -17,6 +17,9 @@ const Navbar = () => {
         <img src={logoImg} alt="logo" />
       </div>
 
+
+
+
       {/* HAMBURGER STARTS FROM HERE */}
       <div className='hamburger' onClick={() => sethamburger_move(prev => !prev)}>
       
@@ -28,7 +31,9 @@ const Navbar = () => {
       </div>
 
       {/* SLIDE FOR MENU */}
-      <div>
+      {/* <div> */}
+
+        
 
         {hamburger_move && (
  <div className='for_btns-of-slide'>
@@ -37,7 +42,7 @@ const Navbar = () => {
         
   {/* ABOUT BUTTON */}
       <div className='all-btns' onMouseEnter={() => setAbout_btn_move(true)}
-        onMouseLeave={() => setAbout_btn_move(false)} >
+         onMouseLeave={() => setAbout_btn_move(false)} >
         <button className='for_simple_btns'>About</button>
 
         {About_btn_move && (
@@ -119,6 +124,13 @@ const Navbar = () => {
      )}
 
       {/* HAMBUGER ENDS HERE */}
+
+
+
+
+
+
+        
 
 
 
@@ -213,7 +225,7 @@ const Navbar = () => {
      
         </div>
       </div>
-        </div>
+        // </div>
       )
     
 }

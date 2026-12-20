@@ -95,6 +95,7 @@ color: rgb(224, 247, 255);
     left: 0%;
     text-align: center;
     letter-spacing: 0.3rem;
+    z-index: 1;
   }
   .introduction-of-BM{
     display: none;
