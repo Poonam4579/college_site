@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Abel&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Federant&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
 
 .about-section{
- 
+
 }
 .main-mission-heading{
 margin: 10% 3%;
@@ -187,11 +187,54 @@ padding: 0;
 .academic-s-img{
 max-width: 100%;
 box-shadow: 5px 5px 10px rgb(68, 68, 68);
-}
-.academic-s-img{
 width: 70%;
 height: 250px;
 border: 1px solid black;
 border-radius: 2px;
+}
 
+@media (max-width: 480px){
+  .about_founder_section{
+    flex-direction: column;
+  }
+  .current_section{
+    flex-direction: column;
+  }
+  .achivements-heading{
+    top: 27%;
+    left: 10%;
+    font-size: 1.8rem;
+    letter-spacing: 0.7rem;
+  }
+  .achieve-hero-image{
+    margin: 0;
+  }
+  .rating{
+    margin-top: 25%;
+  }
+  .academic-achievement-heading {
+margin-top: 20%;
+margin-bottom: 10%;
+font-size: 2.2rem;
+  }
+  .academic-research{
+    grid-template-columns: auto auto auto;
+    column-gap: 20px;
+  }
+  .academic-s-img{
+height: 150px;
+  }
+  .academic-students-container{
+    height: 250px;
+  }
+  .s-name{
+font-size: 0.8rem;
+margin-top: 10%;
+  }
+  .course-name{
+font-size: 0.8rem;
+  }
+  .position{
+font-size: 0.8rem;
+  }
 }

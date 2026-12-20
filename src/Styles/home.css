@@ -338,6 +338,7 @@ margin: 0;
     top: 25%;
     left: 1%;
     font-size: 1.4rem;
+    z-index: 0;
   }
   .introducation_part{
     height: 700px;
@@ -360,6 +361,7 @@ font-size: 2rem;
 width: 30%;
 font-size: 2rem;
 padding: 10px;
+
   }
   
   .rating_heading{
